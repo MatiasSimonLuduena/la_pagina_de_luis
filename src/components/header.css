@@ -1,0 +1,23 @@
+header {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("/images/fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 800px;
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+}
+
+header .hero {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  padding: 20px;
+  color: #fff;
+}
