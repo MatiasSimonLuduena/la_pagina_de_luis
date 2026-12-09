@@ -3,10 +3,12 @@ import "./header.css";
 const Header = () => {
   return (
     <header>
-      <div className="brand">
-        <img src="images/logo.png" alt="Logo" />
-        <h2>La pagina de Luis</h2>
-      </div>
+      <nav>
+        <span className="span-logoAndTitle">
+          <img src="images/logo.png" alt="Logo" />
+          <h2>La pagina de Luis</h2>
+        </span>
+      </nav>
       <div className="hero">
         <h1>
           Una guia <span className="txt-span-color">espiritual</span> para tu

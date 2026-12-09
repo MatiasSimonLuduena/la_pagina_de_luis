@@ -23,22 +23,15 @@ header .hero {
   color: #fff;
 }
 
-header .brand {
-  display: flex;
-  justify-content: start;
-  align-items: center;
-  color: #fff;
-}
-
-header .brand img {
+header nav img {
   width: 20px;
   height: auto;
-  margin-right: 10px;
 }
 
-header .brand h2 {
+header nav h2 {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   font-size: 1.2rem;
   font-weight: 300;
   letter-spacing: 1px;
+  color: #fff;
 }
