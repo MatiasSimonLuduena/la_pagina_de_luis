@@ -1,3 +1,5 @@
+/* Main Reading Styles */
+
 .main-reading {
   display: flex;
   flex-direction: column;
@@ -51,4 +53,23 @@
   font-size: 14px;
   line-height: 1.5;
   color: #333;
+}
+
+/* More Reading Styles */
+.more-reading {
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.more-reading h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 10px 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.more-reading-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }

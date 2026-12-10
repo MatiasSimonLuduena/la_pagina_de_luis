@@ -10,9 +10,7 @@ body {
   font-family: "Inter", sans-serif;
 }
 
-h1,
-h2,
-h3 {
+h1 {
   font-family: "Playfair Display", serif;
 }
 
@@ -35,4 +33,40 @@ h3 {
   align-items: center;
   justify-content: start;
   gap: 10px;
+}
+
+/* CARDS */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  padding-right: 5px;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card .card-content {
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.card .card-content h3 {
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.card .card-content p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #333;
 }
